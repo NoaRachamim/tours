@@ -1,0 +1,15 @@
+# ספריות של הפרונט והבק
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# קבצי הגדרות סודיים
+.env
+backend/.env
+
+# קבצי מערכת של וינדוס או מאק
+.DS_Store
+Thumbs.db
+
+# תיקיות בילד של הפרונט
+frontend/dist/
